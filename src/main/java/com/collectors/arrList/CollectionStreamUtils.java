@@ -12,6 +12,8 @@ import java.util.stream.*;
 
 public class CollectionStreamUtils {
 
+System.out.println("Stream operations/methods.");
+
     // 1. Top N frequent words
     public static List<String> topNFrequentWords(List<String> words, int n) {
         return words.stream()
