@@ -8,7 +8,7 @@ package com.collectors.exception;
 public class ExceptionInStatic {
     static {
         if (true) {
-            throw new RuntimeException("Error in static block");
+            throw new RuntimeException("Error/Exception inside static block!");
         }
     }
 
