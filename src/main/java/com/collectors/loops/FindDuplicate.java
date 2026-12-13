@@ -6,7 +6,9 @@ package com.collectors.loops;
  */
 
 public class FindDuplicate {
+
     public static void main(String[] args) {
+System.out.println("Find duplicate number");
         int[] nums = {3, 1, 3, 4, 2};
 
         int slow = nums[0];
