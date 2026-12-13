@@ -10,6 +10,7 @@ import java.util.*;
 public class MissingNumber {
 
 	public static void main(String[] args) {
+System.out.println("Missing number program");
         ArrayList<Integer> list = new ArrayList<>();
         Collections.addAll(list, 1, 2, 4, 5, 6);
 
