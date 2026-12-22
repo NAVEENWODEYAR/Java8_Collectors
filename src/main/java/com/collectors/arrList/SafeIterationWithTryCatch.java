@@ -9,14 +9,14 @@ import java.util.*;
 
 public class SafeIterationWithTryCatch {
     public static void main(String[] args) {
-        List<String> list = new ArrayList<>(Arrays.asList("A", "B", "C", "D"));
+        List<String> list = new ArrayList<>(Arrays.asList("A", "B", "C", "D","E","F"));
 
         try {
             Iterator<String> it = list.iterator();
             while (it.hasNext()) {
                 String item = it.next();
                 if (item.equals("B")) {
-                    it.remove();  // ✅ Safe removal
+                    it.remove();
                 }
             }
         } catch (ConcurrentModificationException e) {
