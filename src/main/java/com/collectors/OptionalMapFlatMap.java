@@ -9,6 +9,7 @@ import java.util.Optional;
 
 public class OptionalMapFlatMap {
     public static void main(String[] args) {
+System.out.println("FlatMap demo using optional");
         Optional<String> name = Optional.of("OpenAI");
 
         // Using map to transform the value
