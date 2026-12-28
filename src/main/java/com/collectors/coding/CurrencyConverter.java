@@ -16,7 +16,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 
 public class CurrencyConverter {
 
-    private static final String API_URL = "https://api.exchangerate.host/convert";
+    private static final String API_URL = "https://allratestoday.com/api/compat/exchangerate-host/convert";
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
